@@ -19,6 +19,86 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "nemesiis-microsoft-dotnet-flaw-what-small-businesses-need-to-do",
+    title: "NemesIIS: What the Microsoft .NET Security Flaw Means for Your Small Business",
+    excerpt:
+      "The NCSC has told UK businesses to take immediate action over a critical flaw in Microsoft's .NET Framework that attackers are already using. Here's who's affected, in plain English, and what to do this week.",
+    content: `On 9 December 2026 the UK's **National Cyber Security Centre (NCSC)** told organisations to take "immediate action" over a critical flaw in Microsoft software, and the BBC and others covered it. The flaw is nicknamed **"NemesIIS"**, and attackers are already using it.
+
+You may have heard about PHP2Shell back in October. This one is different: it doesn't affect most WordPress sites, but it does affect a lot of websites and business systems built on Microsoft technology. Here's how to tell if it affects you, and what to do.
+
+## What is .NET, and what is IIS?
+
+**.NET Framework** is Microsoft's software for building websites and business applications that run on Windows servers. The part that runs websites is called **ASP.NET**, and the Microsoft web server it runs on is called **IIS**. Hence the nickname: Nemes-**IIS**.
+
+You never see any of this as a visitor, but plenty of UK businesses rely on it, often without knowing. It's common in:
+
+- **Custom-built websites and portals**, especially ones built some years ago by a local developer or agency
+- **"Windows hosting" packages** from mainstream web hosts
+- **Booking, ordering, customer-login and staff-portal systems** from software suppliers
+- **Your own Windows servers**, if you have an office server running web-based software
+
+## What happened?
+
+- **December 2026:** Microsoft released a fix for a code injection flaw, **CVE-2026-142748**, in its monthly security update. It's rated **9.8 out of 10** for severity. In the worst case, it lets an attacker **run their own code on the server without needing a password**.
+- **9 December 2026:** the NCSC said it was aware of **active exploitation**, and urged UK organisations to act immediately.
+- Security firm Huntress said it had already seen **more than 500 servers across 465 businesses** hit by attempts to exploit it.
+
+## Does it affect me?
+
+According to the NCSC, you're affected if you run:
+
+- **Microsoft .NET Framework 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8 or 4.8.1** where the vulnerable ASP.NET features are used
+- **Microsoft IIS web servers with ASP.NET switched on**
+- **Microsoft or third-party applications** that use the affected part of ASP.NET
+
+**You're probably not affected by this particular flaw if** your website is on WordPress, Wix, Squarespace, Shopify or another platform that runs on Linux. That doesn't mean you can skip updates, though: keep reading.
+
+Some clues that your website runs on Microsoft technology:
+
+- Page addresses ending in **.aspx**
+- Your hosting plan or invoice mentions **"Windows hosting"**, "ASP.NET" or "IIS"
+- Your developer or software supplier mentions "the .NET site" or "the Windows server"
+
+If you're not sure, our free check below can usually tell from the outside. It can't see whether the fix has been installed, though, so you still need to ask the people who look after the server.
+
+## Three things to do this week
+
+### 1. Find out what your website and systems run on
+
+Make a short list: your website, any customer login or booking system, and any web-based software your staff use. For each one, ask whoever looks after it (your host, developer or IT supplier):
+
+> "Does this run on Microsoft IIS or ASP.NET, and has Microsoft's December 2026 security update for CVE-2026-142748 (NemesIIS) been installed?"
+
+Get the answer in writing, by email.
+
+### 2. Make sure the update is installed
+
+- **If your host or supplier manages the server:** they should patch it for you, but don't assume. Ask for confirmation of the date it was installed.
+- **If you or your IT person manage the server:** install the latest Windows and .NET Framework updates now, using Windows Update or your usual patching tool, and restart the server if asked.
+- **If the server can't be updated straight away:** the NCSC suggests temporarily restricting access to it, for example by switching off the affected service or only allowing your own office to reach it, until it's patched.
+
+### 3. Check for signs of a break-in
+
+Because attackers started using this flaw very soon after the fix came out, a server that's now patched may already have been got at. Ask whoever runs it to check for unfamiliar files, new user accounts and unusual activity since early December. If you think you've been hacked, you can report it through the NCSC's website, and contact your host or IT supplier straight away.
+
+## The bigger picture
+
+The researcher who found NemesIIS said he used an AI model to help find it. That's the second major web security story in two months where AI sped up the discovery. Expect more. The businesses that come off best are the ones that know what their website and systems run on, and who's responsible for keeping each one up to date. Our [website security checklist](/blog/small-business-website-security-checklist) is a good place to start.
+
+*Sources: the NCSC alert "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET" (9 December 2026) and BBC News reporting, checked on 10 December 2026. Details may change as the story develops.*`,
+    date: "2026-12-10",
+    readTime: "5 min read",
+    category: "Website Security",
+    audience: "business",
+    help: "securesitecheck",
+    featured: true,
+    author: {
+      name: "Future Tech Blog",
+      avatar: "FT"
+    }
+  },
+  {
     slug: "php2shell-what-small-businesses-need-to-do",
     title: "PHP2Shell: What the Big PHP Security Flaw Means for Your Small Business Website",
     excerpt:
